@@ -6,7 +6,7 @@ test_interp.py
  - runs model_mod_check for 2 model_mod_checks for the random points * [vertisheight, etc.]
 
 ```
-test_interp.py -vv -x
+pytest test_interp.py -vv -x
 ```
 
 test_case_to_namelist.py
@@ -25,7 +25,7 @@ Compile with.
 
 Run
 
-`test_interp.py`
+`pytest test_interp.py`
 
 
 Once the tests have run, run the following in the build directory:
