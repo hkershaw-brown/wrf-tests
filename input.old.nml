@@ -1,3 +1,9 @@
+&model_mod_check_gc_nml
+   input_state_files     = 'wrfinput_d01'
+   output_state_files    = 'mmc_output1.nc'
+  vert_coord = 3
+/
+
 &probit_transform_nml
    /
 
@@ -242,7 +248,7 @@
 # an internal structure that speeds up searches.  don't change it
 # based on your grid size.  nlon must be an odd number.
 &location_nml
-   horiz_dist_only             = .false.,
+   horiz_dist_only             = .true.,
    vert_normalization_pressure = 6666666.7,
    vert_normalization_height   = 5000000.0,
    vert_normalization_level    = 2666.7,

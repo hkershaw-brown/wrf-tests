@@ -1,0 +1,4 @@
+diff -qs convert_vertical_state_task_0000 old_vert/convert_vertical_state_task_0000
+diff -qs convert_vertical_state_task_0001 old_vert/convert_vertical_state_task_0001
+diff -qs convert_vertical_state_task_0002 old_vert/convert_vertical_state_task_0002
+diff -qs convert_vertical_state_task_0003 old_vert/convert_vertical_state_task_0003

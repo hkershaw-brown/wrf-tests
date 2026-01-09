@@ -1,3 +1,9 @@
+&model_mod_check_gc_nml
+   input_state_files     = 'wrfinput_d01'
+   output_state_files    = 'mmc_output1.nc'
+  vert_coord = 3
+/
+
 &probit_transform_nml
    /
 
