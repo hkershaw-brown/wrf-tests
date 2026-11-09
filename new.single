@@ -545,15 +545,15 @@
    test1thru             = 4
    run_tests             = 1,2,3,4
    x_ind                 = 87370
-   loc_of_interest       = 358.483, 44.179, 58982.5
-   quantity_of_interest  = 'QTY_LANDMASK'
+   loc_of_interest       = 1.035, 44.009, 1000.0
+   quantity_of_interest  = 'QTY_10M_V_WIND_COMPONENT'
    interp_test_dlon      = 0.1
    interp_test_dlat      = 0.1
    interp_test_dvert     = 1000.0
    interp_test_lonrange  = 250.0,  260.0
    interp_test_latrange  =  30.0,   45.0
    interp_test_vertrange = 2000.0, 4000.0
-   interp_test_vertcoord = 'VERTISPRESSURE'
+   interp_test_vertcoord = 'VERTISSURFACE'
    verbose               = .false.
    /
 

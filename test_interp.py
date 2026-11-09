@@ -11,8 +11,11 @@ NML_PATH_1 = "input.new.nml"
 NML_PATH_2 = "input.old.nml"
 WORK_NML_PATH = "input.nml"
 BACKUP_PATH = WORK_NML_PATH + ".bak"
-EXE_PATH_1 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.wrf-wrf-chem/models/wrf_unified/work/model_mod_check"
-EXE_PATH_2 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.wrf-wrf-chem/models/wrf/work/model_mod_check"
+#EXE_PATH_1 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.wrf-wrf-chem/models/wrf_unified/work/model_mod_check"
+#EXE_PATH_2 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.wrf-wrf-chem/models/wrf/work/model_mod_check"
+EXE_PATH_1 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.pull_741/models/wrf_unified/work/model_mod_check"
+EXE_PATH_2 = "/Users/hkershaw/DART/Projects/wrf_refactor/DART.pull_741/models/wrf/work/model_mod_check"
+
 
 def generate_test_cases_for_vertcoord(vertcoord, N=100, nc_file='wrfinput_d01'):
     """
@@ -49,16 +52,28 @@ def generate_test_cases_for_vertcoord(vertcoord, N=100, nc_file='wrfinput_d01'):
         "QTY_VAPOR_MIXING_RATIO",
         "QTY_QVAPOR",
         "QTY_SURFACE_PRESSURE",
-        "QTY_U10_WIND_COMPONENT",
-        "QTY_V10_WIND_COMPONENT",
+        "QTY_10M_U_WIND_COMPONENT",
+        "QTY_10M_V_WIND_COMPONENT",
         "QTY_DENSITY",
         "QTY_LANDMASK",
         "QTY_SURFACE_ELEVATION",
         "QTY_SURFACE_TYPE",
-        "QTY_SPECIFIC_HUMIDITY"
+        "QTY_SPECIFIC_HUMIDITY",
+        "QTY_TEMPERATURE"
     ]
 
-    #quantities = ["QTY_SPECIFIC_HUMIDITY"]
+    #quantities = ["QTY_TEMPERATURE"]
+
+    surface_quantities = [
+        "QTY_SURFACE_PRESSURE",
+        "QTY_10M_U_WIND_COMPONENT",
+        "QTY_10M_V_WIND_COMPONENT",
+        "QTY_SURFACE_ELEVATION",
+        "QTY_LANDMASK",
+        "QTY_SURFACE_TYPE"
+    ]
+
+    #quantities = surface_quantities
 
     #np.random.seed(42)  # For reproducibility
     heights = np.random.uniform(400, 2000, N)
@@ -130,7 +145,8 @@ def backup_restore_nml():
 
 # Generate all (verticoord, test_case) pairs for parametrization
 #vertical_options = ["VERTISHEIGHT", "VERTISPRESSURE", "VERTISSURFACE", "VERTISLEVEL", "VERTISUNDEF"]
-vertical_options = ["VERTISHEIGHT", "VERTISPRESSURE", "VERTISLEVEL"]
+vertical_options = ["VERTISHEIGHT", "VERTISPRESSURE", "VERTISLEVEL", "VERTISSURFACE"]
+#vertical_options = ["VERTISSURFACE"]
 
 all_test_params = []
 for verticoord in vertical_options:
